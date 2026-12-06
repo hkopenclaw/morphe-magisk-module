@@ -132,4 +132,16 @@ build-mode = "module"
 arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.cht.ottPlayer-7.12.1017-all/com.cht.ottPlayer-7.12.1017-all.apk"
 version = "7.12.1017"
+enabled = false
+
+[HeaDuck]
+patches-source = "hkopenclaw/headuck-patches"
+patches-version = "latest"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.headuck.headuckblocker.dev-0.2.27-all/com.headuck.headuckblocker.dev-0.2.27-all.apk"
+version = "0.2.27"
 enabled = true
