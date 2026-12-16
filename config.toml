@@ -142,6 +142,7 @@ cli-version = "latest"
 rv-brand = "Morphe"
 build-mode = "module"
 arch = "all"
+# uptodown-dlurl = "https://hami-video.en.uptodown.com/android/download"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.headuck.headuckblocker.dev-0.2.27-all/com.headuck.headuckblocker.dev-0.2.27-all.apk"
 version = "0.2.27"
 enabled = true
