@@ -8,4 +8,7 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 Patches: hkopenclaw/headuck-patches/patches-1.0.4.mpp  
 [Changelog](https://github.com/hkopenclaw/headuck-patches/releases/tag/v1.0.4)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
+
+Skipped:  
+Patches: hkopenclaw/headuck-patches/patches-1.0.4.mpp    
