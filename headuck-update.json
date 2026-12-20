@@ -1,6 +1,6 @@
 {
-  "version": "v0.2.27 (patches 1.1.0.mpp)",
-  "versionCode": 30,
-  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/30/headuck-morphe-module-v0.2.27-all.zip",
+  "version": "v0.2.27 (patches 1.1.1.mpp)",
+  "versionCode": 31,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/31/headuck-morphe-module-v0.2.27-all.zip",
   "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
 }
