@@ -819,6 +819,14 @@ build_rv() {
 				return 0
 			fi
 		fi
+		if [ "$build_mode" = "module" ]; then
+			# morphe-desktop >=2.8.0 ignores a --striplibs keep-list with no
+			# intersection with the APK architectures, so the mips trick
+			# above no longer strips anything. Strip native libs here;
+			# the module bind-mounts over the stock install, whose libs
+			# are used at runtime.
+			zip -q -d "$patched_apk" 'lib/*' >/dev/null 2>&1 || :
+		fi
 		if [ "$build_mode" = apk ]; then
 			if [ "${NORB:-}" != true ] || { [ ! -f "$patched_apk" ] && [ ! -f "$apk_output" ]; }; then
 				mv -f "$patched_apk" "$apk_output"
