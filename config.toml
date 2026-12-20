@@ -12,6 +12,7 @@ build-mode = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
+enabled = false
 
 [Music-Morphe]
 app-name = "Music"
@@ -20,6 +21,7 @@ arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 enable-update-checks = true
+enabled = false
 
 [Reddit-Morphe]
 app-name = "Reddit"
@@ -27,7 +29,7 @@ build-mode = "apk"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
 dpi = "120-640dpi"
-enable-update-checks = true
+enabled = false
 
 [GooglePhotos]
 build-mode = "both"
@@ -36,6 +38,7 @@ rv-brand = "DeVanced"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
 enable-update-checks = true
+enabled = false
 
 [Twitter]
 patches-source = "crimera/piko"
@@ -44,3 +47,88 @@ rv-brand = "Piko"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
 included-patches = "'NewX: Restore Twitter branding'"
 enable-update-checks = true
+enabled = false
+
+[KineStop]
+patches-source = "rushiranpise/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# softonic-dlurl = "https://kinestop-car-sickness-aid.en.softonic.com/android"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.urbandroid.kinestop-5.1/com.urbandroid.kinestop-5.1-all.apk"
+enabled = false
+
+[Pixiv-De-Vanced]
+patches-source = "RookieEnough/De-Vanced"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "DeVanced"
+build-mode = "module"
+arch = "all"
+# uptodown-dlurl = "https://pixiv.en.uptodown.com/android"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/jp.pxv.android-6.141.1/jp.pxv.android-6.141.1-all.apk"
+version = "6.141.1"
+enabled = false
+
+[Pixiv-Morphe]
+patches-source = "kiraio-moe/Lain-Patches"
+patches-version = "v1.4.0-dev.3"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# uptodown-dlurl = "https://pixiv.en.uptodown.com/android"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/jp.pxv.android-6.189.0/jp.pxv.android-6.189.0-all.apk"
+version = "6.189.0"
+enabled = false
+
+[Sofascore]
+patches-source = "heval99/Heval-Morphe-Patches"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/sofascore/soccer-scores-and-sports-livescore-sofascore/"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.sofascore.results-26.09.14-all/com.sofascore.results-26.09.14-all.apkm"
+enabled = false
+
+[ViuTV]
+patches-source = "hkopenclaw/viutv-patches"
+patches-version = "latest"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "apk"
+arch = "all"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.hktve.viutv-2.17.0-all/com.hktve.viutv-2.17.0-all.apkm"
+version = "2.17.0"
+enabled = false
+
+[Hami]
+patches-source = "hkopenclaw/hami-patches"
+patches-version = "latest"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.cht.ottPlayer-7.12.1017-all/com.cht.ottPlayer-7.12.1017-all.apk"
+version = "7.12.1017"
+enabled = false
+
+[HeaDuck]
+patches-source = "hkopenclaw/headuck-patches"
+patches-version = "latest"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# uptodown-dlurl = "https://hami-video.en.uptodown.com/android/download"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.headuck.headuckblocker.dev-0.2.27-all/com.headuck.headuckblocker.dev-0.2.27-all.apk"
+version = "0.2.27"
+enabled = true
