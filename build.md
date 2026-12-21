@@ -1,8 +1,8 @@
-KineStop: 5.6  
+Pixiv-De-Vanced: 6.202.1  
 
 [morphe-magisk-module](https://github.com/hkopenclaw/morphe-magisk-module)
   
-Patches: rushiranpise/morphe-patches/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
