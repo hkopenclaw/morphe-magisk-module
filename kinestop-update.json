@@ -1,6 +1,6 @@
 {
-  "version": "v5.1 (patches 1.21.5.mpp)",
-  "versionCode": 2,
-  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/2/kinestop-morphe-module-v5.1-all.zip",
+  "version": "v5.6 (patches 1.24.0.mpp)",
+  "versionCode": 32,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/32/kinestop-morphe-module-v5.6-all.zip",
   "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
 }
