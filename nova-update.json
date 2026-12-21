@@ -1,0 +1,6 @@
+{
+  "version": "v8.1.6 (patches 1.0.2.mpp)",
+  "versionCode": 34,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/34/nova-morphe-module-v8.1.6-all.zip",
+  "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
+}
