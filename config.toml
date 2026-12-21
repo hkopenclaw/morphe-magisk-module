@@ -37,7 +37,7 @@ arch = "all"
 # uptodown-dlurl = "https://pixiv.en.uptodown.com/android"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/jp.pxv.android-6.202.1-all/jp.pxv.android-6.202.1-all.apk"
 version = "6.202.1"
-enabled = true
+enabled = false
 
 [Pixiv-Morphe]
 patches-source = "kiraio-moe/Lain-Patches"
@@ -101,3 +101,16 @@ arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.headuck.headuckblocker.dev-0.2.27-all/com.headuck.headuckblocker.dev-0.2.27-all.apk"
 version = "0.2.27"
 enabled = false
+
+
+[Nova]
+enabled = true
+patches-source = "hkopenclaw/nova-patches"
+patches-version = "latest"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+version = "81006 (8.1.6)"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.teslacoilsw.launcher-8.1.6-all/com.teslacoilsw.launcher-8.1.6-all.apk"
