@@ -71,7 +71,7 @@ rv-brand = "Morphe"
 build-mode = "module"
 arch = "all"
 # softonic-dlurl = "https://kinestop-car-sickness-aid.en.softonic.com/android"
-direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.urbandroid.kinestop-5.1/com.urbandroid.kinestop-5.6-all.apk"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.urbandroid.kinestop-5.6/com.urbandroid.kinestop-5.6-all.apk"
 enabled = true
 
 [Pixiv-De-Vanced]
