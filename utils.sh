@@ -566,7 +566,7 @@ get_archive_pkg_name() { echo "$__ARCHIVE_PKG_NAME__"; }
 # -------------------- direct --------------------
 dl_direct() {
 	local url=$1 version=${2// /-} output=$3 arch=$4 _dpi=$5
-	if ! grep -q "${version_f#v}-${arch// /}" <<<"$url"; then
+	local ver_arch="${version_f#v}-${arch// /}"; local ver_arch_sanitized="${ver_arch//[()]/.}"; if ! grep -q "$ver_arch" <<<"$url" && ! grep -q "$ver_arch_sanitized" <<<"$url"; then
 		epr "Given direct-dlurl for $output is not compatible. Set proper 'arch' and 'version' options."
 		return 1
 	fi
