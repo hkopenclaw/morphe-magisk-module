@@ -897,7 +897,7 @@ module_config() {
 		ma="arm"
 	fi
 	echo "PKG_NAME=$2
-PKG_VER=$3
+PKG_VER='$3'
 MODULE_ARCH=$ma" >"$1/config"
 }
 module_prop() {
