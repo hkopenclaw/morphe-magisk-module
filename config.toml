@@ -74,9 +74,8 @@ rv-brand = "Morphe"
 build-mode = "apk"
 arch = "all"
 # uptodown-dlurl = "https://viutv.en.uptodown.com/android"
-direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.hktve.viutv-2.17.0-all/com.hktve.viutv-2.17.0-all.apkm"
-version = "2.17.0"
-enabled = false
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.hktve.viutv-2.18.0-all/com.hktve.viutv-2.18.0-all.apkm"
+enabled = true
 
 [Hami]
 patches-source = "hkopenclaw/hami-patches"
