@@ -75,7 +75,7 @@ build-mode = "apk"
 arch = "all"
 # uptodown-dlurl = "https://viutv.en.uptodown.com/android"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.hktve.viutv-2.18.0-all/com.hktve.viutv-2.18.0-all.apkm"
-enabled = true
+enabled = false
 
 [Hami]
 patches-source = "hkopenclaw/hami-patches"
@@ -113,4 +113,4 @@ build-mode = "module"
 arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.teslacoilsw.launcher-8.1.6-all/com.teslacoilsw.launcher-81006.8.1.6.-all.apk"
 version = "81006 (8.1.6)"
-enabled = false
+enabled = true
