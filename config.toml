@@ -104,7 +104,6 @@ version = "0.2.27"
 enabled = false
 
 [Nova]
-enabled = true
 patches-source = "hkopenclaw/nova-patches"
 patches-version = "latest"
 cli-source = "MorpheApp/morphe-cli"
