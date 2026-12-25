@@ -1,6 +1,6 @@
 {
-  "version": "v81006 (8.1.6) (patches 1.0.3.mpp)",
-  "versionCode": 38,
-  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/38/nova-morphe-module-v81006(8.1.6)-all.zip",
+  "version": "v81006 (8.1.6) (patches 1.1.0.mpp)",
+  "versionCode": 40,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/40/nova-morphe-module-v81006(8.1.6)-all.zip",
   "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
 }
