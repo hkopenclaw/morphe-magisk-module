@@ -63,7 +63,7 @@ arch = "all"
 # uptodown-dlurl = "https://hami-video.en.uptodown.com/android"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.cht.ottPlayer-7.12.1032-all/com.cht.ottPlayer-7.12.1032-all.apk"
 version = "7.12.1032"
-enabled = true
+enabled = false
 
 [HeaDuck]
 patches-source = "hkopenclaw/headuck-patches"
@@ -88,7 +88,7 @@ build-mode = "module"
 arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.teslacoilsw.launcher-8.1.6-all/com.teslacoilsw.launcher-81006.8.1.6.-all.apk"
 version = "81006 (8.1.6)"
-enabled = false
+enabled = true
 
 [ViuTV]
 patches-source = "hkopenclaw/viutv-patches"
