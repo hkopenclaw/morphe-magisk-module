@@ -1,8 +1,8 @@
-Nova: 81006 (8.1.6)  
+SolidExplorer: 3.6.7  
 
 [morphe-magisk-module](https://github.com/hkopenclaw/morphe-magisk-module)
   
-Patches: hkopenclaw/nova-patches/patches-1.1.0.mpp  
-[Changelog](https://github.com/hkopenclaw/nova-patches/releases/tag/v1.1.0)
+Patches: BholeyKaBhakt/android-patches-xtra/patches-2.18.1.mpp  
+[Changelog](https://github.com/BholeyKaBhakt/android-patches-xtra/releases/tag/v2.18.1)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    

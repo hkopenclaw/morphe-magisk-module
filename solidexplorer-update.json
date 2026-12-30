@@ -1,0 +1,6 @@
+{
+  "version": "v3.6.7 (patches 2.18.1.mpp)",
+  "versionCode": 41,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/41/solidexplorer-morphe-module-v3.6.7-all.zip",
+  "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
+}
