@@ -52,6 +52,18 @@ arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.sofascore.results-26.09.14-all/com.sofascore.results-26.09.14-all.apkm"
 enabled = false
 
+[Solid Explorer]
+patches-source = "BholeyKaBhakt/android-patches-xtra"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/neatbytes/solid-explorer-file-manager/"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/pl.solidexplorer2-3.6.7-all/pl.solidexplorer2-3.6.7-all.apkm"
+version = "3.6.7"
+enabled = true
+
 [Hami]
 patches-source = "hkopenclaw/hami-patches"
 patches-version = "latest"
@@ -88,7 +100,7 @@ build-mode = "module"
 arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.teslacoilsw.launcher-8.1.6-all/com.teslacoilsw.launcher-81006.8.1.6.-all.apk"
 version = "81006 (8.1.6)"
-enabled = true
+enabled = false
 
 [ViuTV]
 patches-source = "hkopenclaw/viutv-patches"
