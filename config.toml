@@ -52,7 +52,7 @@ arch = "all"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.sofascore.results-26.09.14-all/com.sofascore.results-26.09.14-all.apkm"
 enabled = false
 
-[Solid Explorer]
+[SolidExplorer]
 patches-source = "BholeyKaBhakt/android-patches-xtra"
 cli-source = "MorpheApp/morphe-cli"
 cli-version = "latest"
