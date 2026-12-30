@@ -62,6 +62,18 @@ arch = "all"
 # apkmirror-dlurl = "https://www.apkmirror.com/apk/neatbytes/solid-explorer-file-manager/"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/pl.solidexplorer2-3.6.7-all/pl.solidexplorer2-3.6.7-all.apkm"
 version = "3.6.7"
+enabled = false
+
+[ChatGPT]
+patches-source = "lokesh-sparrow/loki-patches"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/openai/chatgpt/"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.openai.chatgpt-1.2026.356-all/com.openai.chatgpt-1.2026.356-all.apkm"
+version = "1.2026.356"
 enabled = true
 
 [Hami]
