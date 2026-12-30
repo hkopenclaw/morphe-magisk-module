@@ -1,8 +1,8 @@
-ChatGPT: 1.2026.356  
+Grok: 1.2.66-release.00  
 
 [morphe-magisk-module](https://github.com/hkopenclaw/morphe-magisk-module)
   
-Patches: lokesh-sparrow/loki-patches/patches-3.12.2.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2)
+Patches: XXLC/grok-morphe-patches/patches-1.6.0.mpp  
+[Changelog](https://github.com/XXLC/grok-morphe-patches/releases/tag/v1.6.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    
