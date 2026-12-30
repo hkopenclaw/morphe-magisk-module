@@ -74,6 +74,18 @@ arch = "all"
 # apkmirror-dlurl = "https://www.apkmirror.com/apk/openai/chatgpt/"
 direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/com.openai.chatgpt-1.2026.356-all/com.openai.chatgpt-1.2026.356-all.apkm"
 version = "1.2026.356"
+enabled = false
+
+[Grok]
+patches-source = "XXLC/grok-morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
+cli-version = "latest"
+rv-brand = "Morphe"
+build-mode = "module"
+arch = "all"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/spacex-super-intelligence/grok/"
+direct-dlurl = "https://github.com/hkopenclaw/morphe-apks/releases/download/ai.x.grok-1.2.66-release.00-all/ai.x.grok-1.2.66-release.00-all.apkm"
+version = "1.2.66-release.00"
 enabled = true
 
 [Hami]
