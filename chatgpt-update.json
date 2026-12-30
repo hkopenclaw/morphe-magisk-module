@@ -1,0 +1,6 @@
+{
+  "version": "v1.2026.356 (patches 3.12.2.mpp)",
+  "versionCode": 42,
+  "zipUrl": "https://github.com/hkopenclaw/morphe-magisk-module/releases/download/42/chatgpt-morphe-module-v1.2026.356-all.zip",
+  "changelog": "https://raw.githubusercontent.com/hkopenclaw/morphe-magisk-module/update/build.md"
+}
